@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Loyola High School</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(to bottom,#f4f7fb,#eef3fb);
+    scroll-behavior:smooth;
+}
+
+/* ===== TOP MENU ===== */
+
+.about-menu{
+    position:sticky;
+    top:0;
+    background:#ffffff;
+    display:flex;
+    justify-content:center;
+    gap:60px;
+    padding:25px 0;
+    border-bottom:2px solid #eee;
+    z-index:1000;
+}
+
+.about-menu a{
+    text-decoration:none;
+    font-weight:600;
+    font-size:18px;
+    color:#1a2b4c;
+    position:relative;
+    padding-bottom:8px;
+    transition:0.3s;
+}
+
+.about-menu a.active,
+.about-menu a:hover{
+    color:#0b5e2e;
+}
+
+.about-menu a.active::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:0;
+    width:100%;
+    height:3px;
+    background:#d4af37;
+}
+
+/* ===== SECTIONS ===== */
+
+.section{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:120px 10%;
+    opacity:0;
+    transform:translateY(80px);
+    transition:1s ease;
+}
+
+.section.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+.section:nth-child(even){
+    flex-direction:row-reverse;
+    background:#ffffff;
+}
+
+.section:nth-child(odd){
+    background:linear-gradient(to right,#f8fbff,#eef2f9);
+}
+
+.text{
+    width:50%;
+}
+
+.text h2{
+    font-size:72px;   /* VERY BIG CAPTION */
+    font-weight:900;
+    color:#0b1f3a;   /* Loyola navy */
+    margin-bottom:40px;
+    line-height:1.1;
+    position:relative;
+}
+
+.text h2::after{
+    content:"";
+    width:120px;
+    height:6px;
+    background:#d4af37;
+    position:absolute;
+    left:0;
+    bottom:-15px;
+    border-radius:6px;
+}
+
+.text p{
+    font-size:20px;
+    line-height:1.9;
+    color:#444;
+}
+
+.image{
+    width:45%;
+}
+
+.image img{
+    width:100%;
+    border-radius:25px;
+    box-shadow:0 30px 70px rgba(0,0,0,0.15);
+    transition:0.5s;
+}
+
+.image img:hover{
+    transform:scale(1.05);
+}
+
+/* Responsive */
+
+@media(max-width:900px){
+
+    .section{
+        flex-direction:column !important;
+        text-align:center;
+    }
+
+    .text,.image{
+        width:100%;
+    }
+
+    .text h2{
+        font-size:48px;
+    }
+
+    .text h2::after{
+        left:50%;
+        transform:translateX(-50%);
+    }
+
+    .about-menu{
+        gap:20px;
+        flex-wrap:wrap;
+    }
+}
+</style>
+</head>
+<body>
+
+<!-- TOP MENU -->
+<div class="about-menu">
+    <a href="#who" class="nav-link active">Who We Are</a>
+    <a href="#vision" class="nav-link">Vision & Mission</a>
+    <a href="#management" class="nav-link">Management</a>
+    <a href="#journey" class="nav-link">Our Journey</a>
+    <a href="#diversity" class="nav-link">Diversity</a>
+</div>
+
+<!-- SECTIONS -->
+
+<section id="who" class="section">
+    <div class="text">
+        <h2>Who We Are</h2>
+        <p>
+            Loyola High School is a premier institution committed to excellence in academics,
+            discipline and holistic development. We nurture confident, responsible and
+            morally strong individuals prepared for global success.
+        </p>
+    </div>
+    <div class="image">
+        <img src="https://images.unsplash.com/photo-1588072432836-e10032774350">
+    </div>
+</section>
+
+<section id="vision" class="section">
+    <div class="text">
+        <h2>Vision & Mission</h2>
+        <p>
+            Our vision is to build ethical leaders with strong values and global vision.
+            Our mission is to deliver innovative, value-based education in a nurturing
+            environment.
+        </p>
+    </div>
+    <div class="image">
+        <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7">
+    </div>
+</section>
+
+<section id="management" class="section">
+    <div class="text">
+        <h2>Management</h2>
+        <p>
+            Our leadership ensures academic excellence, discipline and transparency
+            through strategic planning and dedicated governance.
+        </p>
+    </div>
+    <div class="image">
+        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978">
+    </div>
+</section>
+
+<section id="journey" class="section">
+    <div class="text">
+        <h2>Our Journey</h2>
+        <p>
+            Since our inception, Loyola High School has steadily grown into a respected
+            institution known for academic distinction and character-building education.
+        </p>
+    </div>
+    <div class="image">
+        <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1">
+    </div>
+</section>
+
+<section id="diversity" class="section">
+    <div class="text">
+        <h2>Diversity</h2>
+        <p>
+            We celebrate cultural diversity and promote inclusive education,
+            fostering unity and mutual respect among students.
+        </p>
+    </div>
+    <div class="image">
+        <img src="https://images.unsplash.com/photo-1497486751825-1233686d5d80">
+    </div>
+</section>
+
+<script>
+const sections = document.querySelectorAll(".section");
+const navLinks = document.querySelectorAll(".nav-link");
+
+window.addEventListener("scroll", () => {
+
+    sections.forEach(section => {
+        const sectionTop = section.getBoundingClientRect().top;
+        const trigger = window.innerHeight - 150;
+
+        if(sectionTop < trigger){
+            section.classList.add("show");
+        }
+
+        const id = section.getAttribute("id");
+        if(window.scrollY >= section.offsetTop - 200){
+            navLinks.forEach(link => {
+                link.classList.remove("active");
+                if(link.getAttribute("href") === "#" + id){
+                    link.classList.add("active");
+                }
+            });
+        }
+    });
+
+});
+</script>
+
+</body>
+</html>

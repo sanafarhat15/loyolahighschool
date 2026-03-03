@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Holistic Development - Loyola High School</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(to bottom,#f4f9f6,#ffffff);
+}
+
+/* Section */
+.activities-section{
+    padding:100px 10%;
+}
+
+.activities-title{
+    text-align:center;
+    font-size:50px;
+    font-weight:800;
+    color:#0b5e2e;
+    margin-bottom:20px;
+}
+
+.activities-subtitle{
+    text-align:center;
+    font-size:18px;
+    color:#555;
+    margin-bottom:80px;
+}
+
+/* Grid */
+.activities-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:45px;
+}
+
+/* Card */
+.activity-card{
+    background:#ffffff;
+    border-radius:25px;
+    overflow:hidden;
+    box-shadow:0 20px 40px rgba(0,0,0,0.08);
+    transition:0.4s ease;
+    display:flex;
+    flex-direction:column;
+}
+
+.activity-card:hover{
+    transform:translateY(-10px);
+}
+
+.activity-card img{
+    width:100%;
+    height:240px;
+    object-fit:cover;
+}
+
+/* Content */
+.activity-content{
+    padding:30px;
+    flex:1;
+}
+
+.activity-content h3{
+    font-size:26px;
+    font-weight:700;
+    color:#0b5e2e;
+    margin-bottom:10px;
+}
+
+.activity-content .tagline{
+    font-size:14px;
+    color:#d4af37;
+    font-weight:600;
+    margin-bottom:15px;
+    letter-spacing:1px;
+}
+
+.activity-content p{
+    font-size:15px;
+    line-height:1.7;
+    color:#444;
+}
+
+/* Hidden Content */
+.more-text{
+    display:none;
+    margin-top:10px;
+}
+
+/* Button */
+.read-btn{
+    margin-top:15px;
+    padding:8px 18px;
+    background:#0b5e2e;
+    color:#fff;
+    border:none;
+    border-radius:20px;
+    font-size:13px;
+    cursor:pointer;
+    transition:0.3s ease;
+}
+
+.read-btn:hover{
+    background:#d4af37;
+    color:#000;
+}
+
+/* Responsive */
+@media(max-width:768px){
+    .activities-section{
+        padding:70px 6%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<section class="activities-section">
+
+<h2 class="activities-title">Extra Curricular Activities - Loyola High School</h2>
+<p class="activities-subtitle">
+Empowering students through academics, life skills, and future-ready learning experiences.
+</p>
+
+<div class="activities-grid">
+
+<!-- Teaching Methodologies -->
+<div class="activity-card">
+<img src="https://images.unsplash.com/photo-1584697964403-7d9e9d1d5b2e">
+<div class="activity-content">
+<h3>Teaching Methodologies</h3>
+<div class="tagline">INNOVATIVE & INTERACTIVE LEARNING</div>
+<p>
+We combine modern teaching strategies with concept-based learning.
+<span class="more-text">
+Our classrooms encourage discussion, collaboration, digital integration, and student participation to ensure strong academic understanding.
+</span>
+</p>
+<button class="read-btn" onclick="toggleText(this)">Read More</button>
+</div>
+</div>
+
+<!-- Ex-Seed -->
+<div class="activity-card">
+<img src="https://images.unsplash.com/photo-1509062522246-3755977927d7">
+<div class="activity-content">
+<h3>Ex-Seed Learning</h3>
+<div class="tagline">STRUCTURED CONCEPT CLARITY PROGRAM</div>
+<p>
+Ex-Seed curriculum focuses on strong fundamentals and analytical thinking.
+<span class="more-text">
+Students learn through structured modules, activities, and assessments that enhance creativity and deeper subject understanding.
+</span>
+</p>
+<button class="read-btn" onclick="toggleText(this)">Read More</button>
+</div>
+</div>
+
+<!-- Life Skills -->
+<div class="activity-card">
+<img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b">
+<div class="activity-content">
+<h3>Life Skills Development</h3>
+<div class="tagline">BUILDING CONFIDENT LEADERS</div>
+<p>
+We nurture communication, teamwork, and leadership skills.
+<span class="more-text">
+Programs focus on emotional intelligence, public speaking, decision-making, and confidence building for lifelong success.
+</span>
+</p>
+<button class="read-btn" onclick="toggleText(this)">Read More</button>
+</div>
+</div>
+
+<!-- Beyond Academics -->
+<div class="activity-card">
+<img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18">
+<div class="activity-content">
+<h3>Beyond Academics</h3>
+<div class="tagline">SPORTS • ARTS • CULTURE</div>
+<p>
+Students participate in sports, arts, and cultural activities.
+<span class="more-text">
+These activities promote physical fitness, creativity, discipline, and overall personality development.
+</span>
+</p>
+<button class="read-btn" onclick="toggleText(this)">Read More</button>
+</div>
+</div>
+
+<!-- Intellectual Careers -->
+<div class="activity-card">
+<img src="https://images.unsplash.com/photo-1523580846011-d3a5bc25702b">
+<div class="activity-content">
+<h3>Intellectual Career Guidance</h3>
+<div class="tagline">FUTURE-READY MENTORING</div>
+<p>
+Career counseling programs guide students toward success.
+<span class="more-text">
+Students receive academic mentoring, future planning support, and exposure to competitive exams and professional pathways.
+</span>
+</p>
+<button class="read-btn" onclick="toggleText(this)">Read More</button>
+</div>
+</div>
+
+<!-- Teachers Speak -->
+<div class="activity-card">
+<img src="https://images.unsplash.com/photo-1577896851231-70ef18881754">
+<div class="activity-content">
+<h3>Teachers Speak</h3>
+<div class="tagline">DEDICATED & PASSIONATE EDUCATORS</div>
+<p>
+Our teachers inspire excellence and character building.
+<span class="more-text">
+They focus on mentoring, guiding, and supporting students to achieve academic success while instilling strong moral values.
+</span>
+</p>
+<button class="read-btn" onclick="toggleText(this)">Read More</button>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<script>
+function toggleText(button){
+    const moreText = button.previousElementSibling.querySelector(".more-text");
+    if(moreText.style.display === "inline"){
+        moreText.style.display = "none";
+        button.innerText = "Read More";
+    } else {
+        moreText.style.display = "inline";
+        button.innerText = "Read Less";
+    }
+}
+</script>
+
+</body>
+</html>
