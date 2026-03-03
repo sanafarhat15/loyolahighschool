@@ -1,0 +1,495 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Loyola High School | Excellence in Education</title>
+<link rel="stylesheet"href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins', sans-serif;}
+    body{background:#fff;color:#222;line-height:1.6;scroll-behavior:smooth;}
+
+    header{position:fixed;top:0;width:100%;background:#eff1f2;display:flex;justify-content:space-between;align-items:center;padding:0;box-shadow:0 4px 20px rgba(0,0,0,0.08);z-index:1000;transition:0.3s;}
+    header.scrolled{padding:10px 60px;}
+
+    .logo{font-size:26px;font-weight:800;color:#0a2a66;}
+  
+    .btn{
+      padding:10px 22px;  background:linear-gradient(135deg,#0a2a66,#1e90ff);color:#fff;border-radius:25px;text-decoration:none;font-weight:500;
+    }
+
+    .hero{height:100vh;background:linear-gradient(rgba(9, 9, 93, 0.7),rgba(35, 143, 189, 0.6)), url(bgimg.jpg); background-size: cover; display:flex;align-items:center;justify-content:center;text-align:center;color:white;padding: 10px 20px;position:relative;overflow:hidden;}
+    .hero::after{content:'';position:absolute;inset:0;background:rgba(0,0,0,0.25);}
+    .hero-content{position:relative;z-index:2;max-width:900px;}
+    .hero h1{font-size:50px;font-weight:700;margin-bottom:20px;}
+    .hero p{font-size:18px;margin-bottom:30px;}
+    .hero .btn{background:yellow;color:black;font-weight:600;}
+    .hero .btn:hover{
+      background-color: rgb(87, 152, 236);
+    }
+
+
+    section{padding:100px 80px;}
+    .section-title{text-align:center;margin-bottom:60px;}
+    .section-title h2{font-size:36px;color:#0a2a66;}
+    .section-title p{color:#555;margin-top:10px;}
+
+    .about{max-width:1000px;margin:auto;text-align:center;font-size:17px;color:#444;}
+
+    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:30px;}
+    .card{background:white;padding:35px;border-radius:15px;box-shadow:0 10px 40px rgba(0,0,0,0.08);text-align:center;transition:0.3s;}
+    .card:hover{transform:translateY(-10px);}    
+    .card h3{color:#0a2a66;margin-bottom:15px;}
+
+    .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:30px;text-align:center;}
+    .stat h2{font-size:40px;color:#0a2a66;}
+    .stat p{color:#555;}
+
+    footer{background:#0a2a66;color:white;padding:60px 80px;}
+    .footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:30px;}
+    footer h3{margin-bottom:15px;}
+    footer p, footer a{color:#ddd;text-decoration:none;font-size:14px;}
+    footer a:hover{color:#ffd700;}
+
+
+
+
+
+   nav {
+  display: flex;
+  gap: 25px;
+  align-items: center;
+  margin-right: 5%;
+}
+
+.dropdown {
+  position: relative;
+}
+
+.dropbtn {
+  text-decoration: none;
+  color: #333;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.dropdown-content {
+  position: absolute;
+  top: 40px;
+  left: 0;
+  background: #0a2a66;
+  min-width: 240px;
+  border-radius: 10px;
+  padding: 10px 0;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  z-index: 999;
+
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition: all 0.3s ease;
+}
+
+/* 🔥 SHOW DROPDOWN ON HOVER */
+.dropdown:hover .dropdown-content {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+/* Rotate arrow on hover */
+.dropdown:hover .arrow {
+  transform: rotate(180deg);
+}
+
+
+
+.dropdown-content li {
+  list-style: none;
+}
+
+.dropdown-content li a {
+  display: block;
+  padding: 12px 20px;
+  color: white;
+  text-decoration: none;
+}
+
+.dropdown-content li a:hover {
+  background: rgba(255,255,255,0.2);
+}
+
+.arrow {
+  font-size: x-small;
+  margin-left: 5px;
+  transition: 0.3s;
+}
+
+.rotate {
+  transform: rotate(180deg);
+}
+
+
+    @media(max-width:768px){header{padding:15px 25px;}nav{display:none;}section{padding:80px 25px;}.hero h1{font-size:36px;}}
+  </style>
+</head>
+<body>
+
+<header>
+  <img src="logo.png" width="60px">
+  <div class="logo">Loyola High School</div>
+
+  <nav>
+
+    <div class="dropdown">
+      <a href="#" class="dropbtn">Home</a>
+    </div>
+
+    <div class="dropdown">
+      <a href="#" class="dropbtn">
+        About <span class="arrow">▼</span>
+      </a>
+      <ul class="dropdown-content">
+        <li><a href="#">About LHS</a></li>
+        <li><a href="aboutschool.html">About School</a></li>
+        <li><a href="vii-miis.html">Vision & Mission</a></li>
+      </ul>
+    </div>
+
+    <div class="dropdown">
+      <a href="#" class="dropbtn">
+        School <span class="arrow">▼</span>
+      </a>
+      <ul class="dropdown-content">
+        <li><a href="rules.html">School Rules</a></li>
+        <li><a href="anthem.html">School Anthem</a></li>
+        <li><a href="events.html">Celebration & Events</a></li>
+        <li><a href="extraact.html">Extra Curricular Activities</a></li>
+        <li><a href="safety.html">Safety with us</a></li>
+      </ul>
+    </div>
+
+    <div class="dropdown">
+      <a href="#" class="dropbtn">
+        Academics <span class="arrow">▼</span>
+      </a>
+      <ul class="dropdown-content">
+        <li><a href="teachers.html">Our Teachers</a></li>
+        <li><a href="abcd.html"> Curriculum</a></li>
+        <li><a href="exams.html"> Exam's</a></li>
+      </ul>
+    </div>
+
+    <div class="dropdown">
+      <a href="#" class="dropbtn">
+        Admission <span class="arrow">▼</span>
+      </a>
+      <ul class="dropdown-content">
+        <li><a href="process.html">Process</a></li>
+        <li><a href="fees.html">Fees</a></li>
+      </ul>
+    </div>
+    </div>
+
+    <div class="dropdown">
+      <a href="contact.html" class="dropbtn">
+        Contact <span class="arrow"></span>
+      </a>
+    </div>
+
+  </nav>
+</header>
+
+
+<section class="hero">
+  <div class="hero-content">
+    <h1>Shaping Young Minds for a Brighter Tomorrow</h1>
+    <p>A premium English‑medium institution focused on excellence, discipline, and holistic development.</p>
+    <a href="apply for admission.html" class="btn">Apply for Admission</a>
+  </div>
+</section>
+
+<section id="about">
+  <div class="section-title">
+    <h2>About Loyola High School</h2>
+    <p>Building strong foundations for lifelong learning</p>
+  </div>
+  <div class="cards">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1588072432836-e10032774350" style="width:100%;border-radius:10px;margin-bottom:15px;" />
+      <h3>Our Vision</h3>
+      <p>To create confident, disciplined, and responsible individuals who excel academically and morally.</p>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7" style="width:100%;border-radius:10px;margin-bottom:15px;" />
+      <h3>Our Mission</h3>
+      <p>Deliver quality education with modern teaching methods while preserving strong ethical values.</p>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1" style="width:100%;border-radius:10px;margin-bottom:15px;" />
+      <h3>Our Values</h3>
+      <p>Integrity, discipline, respect, unity, and commitment to excellence.</p>
+    </div>
+  </div>
+</section>
+</section>
+
+<section style="background:#f6f8fc;">
+  <div class="section-title">
+    <h2>Why Choose Loyola</h2>
+    <p>Our core strengths</p>
+  </div>
+  <div class="cards">
+    <div class="card"><h3>Academic Excellence</h3><p>Strong conceptual learning with consistent results.</p></div>
+    <div class="card"><h3>Holistic Development</h3><p>Sports, arts, leadership and life skills.</p></div>
+    <div class="card"><h3>Safe & Disciplined Campus</h3><p>Secure, clean and student‑friendly environment.</p></div>
+  </div>
+</section>
+
+<section style="background:#f6f8fc;">
+  <div class="section-title"><h2>Our Achievements</h2><p>Numbers that reflect excellence</p></div>
+  <div class="stats">
+    <div class="stat"><h2>18+</h2><p>Years of Excellence</p></div>
+    <div class="stat"><h2>100%</h2><p>SSC Results</p></div>
+    <div class="stat"><h2>1200+</h2><p>Happy Students</p></div>
+    <div class="stat"><h2>32+</h2><p>Expert Teachers</p></div>
+  </div>
+</section>
+
+<section>
+  <div class="section-title"><h2>Principal’s Message</h2><p>Leadership with vision</p></div>
+  <div class="about">At Loyola High School, we believe education is not just about academics but about shaping character, discipline, and responsibility. Our mission is to nurture confident learners ready to face the future with integrity.</div>
+</section>
+
+<section id="facilities">
+  <div class="section-title">
+    <h2>World-Class Facilities</h2>
+    <p>Designed for modern learning</p>
+  </div>
+  <div class="cards">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b" style="width:100%;border-radius:10px;margin-bottom:15px;" />
+      <h3>Smart Classrooms</h3>
+      <p>Digitally equipped classrooms to enhance interactive learning.</p>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1581091215367-59ab6c9dbcbf" style="width:100%;border-radius:10px;margin-bottom:15px;" />
+      <h3>Science & Computer Labs</h3>
+      <p>Well-equipped labs for practical and technical education.</p>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1606326608690-4e0281b1d5b6" style="width:100%;border-radius:10px;margin-bottom:15px;" />
+      <h3>Sports & Activities</h3>
+      <p>Physical education and extracurricular activities for all-round growth.</p>
+    </div>
+  </div>
+
+</section>
+
+<section id="testimonials" style="background:#f6f8fc;">
+  <div class="section-title">
+    <h2>What Parents Say</h2>
+    <p>Trust built over years</p>
+  </div>
+  <div class="cards">
+    <div class="card">
+      <p>“Excellent discipline and teaching quality. My child has improved a lot.”</p>
+      <strong>- Parent</strong>
+    </div>
+    <div class="card">
+      <p>“A perfect balance of academics and values.”</p>
+      <strong>- Alumni</strong>
+    </div>
+  </div>
+</section>
+
+<section style="background:white;">
+  <div class="section-title">
+    <h2>Transport</h2>
+    <p></p>
+  </div>
+  <div class="about">
+     Loyola High School provides a safe and reliable transport facility covering Moinabad and nearby areas. Our buses are equipped with GPS tracking and trained drivers to ensure student safety. Each vehicle follows strict safety guidelines with regular maintenance checks. We ensure comfortable and punctual travel for every student.
+  </div>
+</section>
+
+<section id="admission">
+  <div class="section-title">
+    <h2>Admissions Information</h2>
+    <p>Your child’s journey begins here</p>
+  </div>
+  <div class="cards">
+    <div class="card">
+      <h3>Admission Process</h3>
+      <p>Submit enquiry → School visit → Interaction → Admission confirmation.</p>
+    </div>
+    <div class="card">
+      <h3>Classes Offered</h3>
+      <p>Nursery to Class 10 | English Medium | SSC Board</p>
+    </div>
+    <div class="card">
+      <h3>Why Enroll With Us?</h3>
+      <p>Experienced faculty, disciplined environment, excellent results.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>SSC Admission - Loyola High School</title>
+</head>
+<body style="margin:0;padding:0;font-family:Poppins,Arial,sans-serif;background:#ffffff;color:#222;">
+
+<div style="max-width:1200px;margin:80px auto;padding:0 20px;">
+
+  </div>
+</section>
+
+<!-- ====== PREMIUM NAVY BLUE FOOTER ====== -->
+
+<style>
+.footer{
+    background:linear-gradient(135deg,#0a1f44,#102b63);
+    color:#ffffff;
+    padding:60px 20px 20px;
+    font-family:'Poppins',sans-serif;
+}
+
+.footer-container{
+    max-width:1200px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:40px;
+}
+
+.footer h3{
+    margin-bottom:20px;
+    font-size:18px;
+    position:relative;
+}
+
+.footer h3::after{
+    content:"";
+    width:40px;
+    height:3px;
+    background:#4da6ff;
+    position:absolute;
+    left:0;
+    bottom:-8px;
+}
+
+.footer p,
+.footer a{
+    font-size:14px;
+    color:#dcdcdc;
+    text-decoration:none;
+    line-height:1.8;
+}
+
+.footer a:hover{
+    color:#4da6ff;
+    padding-left:5px;
+    transition:0.3s;
+}
+
+.footer ul{
+    list-style:none;
+    padding:0;
+}
+
+.footer ul li{
+    margin-bottom:8px;
+}
+
+.social-icons{
+    margin-top:15px;
+}
+
+.social-icons a{
+    display:inline-block;
+    width:35px;
+    height:35px;
+    line-height:35px;
+    text-align:center;
+    border-radius:50%;
+    background:#1b3a7a;
+    margin-right:8px;
+    color:white;
+    transition:0.3s;
+}
+
+.social-icons a:hover{
+    background:#4da6ff;
+    transform:scale(1.1);
+}
+
+.footer-bottom{
+    border-top:1px solid rgba(255,255,255,0.2);
+    margin-top:40px;
+    padding-top:20px;
+    text-align:center;
+    font-size:13px;
+    color:#cfcfcf;
+}
+</style>
+
+<footer class="footer">
+<div class="footer-container">
+
+    <!-- About School -->
+    <div>
+        <h3>Loyola High School</h3>
+        <p>Providing quality education with strong moral values and academic excellence. Shaping bright futures since years.</p>
+    </div>
+
+    <!-- Quick Links -->
+    <div>
+        <h3>Quick Links</h3>
+        <ul>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Academics</a></li>
+            <li><a href="#">Admissions</a></li>
+            <li><a href="#">Events</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </div>
+
+    <!-- Contact Info -->
+    <div>
+        <h3>Contact Info</h3>
+        <p>📍 Hyderabad, Telangana</p>
+        <p>📞 +91 9876543210</p>
+        <p>📧 loyolaschool@email.com</p>
+    </div>
+
+    <!-- Social Media -->
+    <div>
+        <h3>Follow Us</h3>
+        <p>Stay connected through social platforms.</p>
+
+        <div class="social-icons">
+            <a href="#">F</a>
+            <a href="#">I</a>
+            <a href="#">Y</a>
+            <a href="#">T</a>
+        </div>
+    </div>
+
+</div>
+
+<div class="footer-bottom">
+    © 2026 Loyola High School | All Rights Reserved | Designed by Aestheticories
+</div>
+
+</footer>
+
+ 
+</body>
+</html>

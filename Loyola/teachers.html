@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Teachers & Leadership</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#ffffff;
+}
+
+/* ================= OUR TEACHERS SECTION ================= */
+
+.teachers-section{
+    padding:120px 10%;
+    background:#ffffff;
+}
+
+.teachers-container{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:70px;
+}
+
+.teacher-image{
+    width:45%;
+}
+
+.teacher-image img{
+    width:100%;
+    border-radius:30px;
+    box-shadow:0 30px 60px rgba(0,0,0,0.12);
+}
+
+.teacher-content{
+    width:55%;
+}
+
+.teacher-content h2{
+    font-size:52px;
+    font-weight:800;
+    color:#0b5e2e;
+    margin-bottom:30px;
+}
+
+.teacher-content p{
+    font-size:19px;
+    line-height:1.9;
+    color:#333;
+}
+
+
+/* ================= LEADER SECTION ================= */
+
+.leader-section{
+    padding:140px 10%;
+    background:linear-gradient(135deg,#0a1f44,#102c6b);
+    color:#ffffff;
+}
+
+.leader-title{
+    text-align:center;
+    font-size:70px;
+    font-weight:800;
+    color:#d4af37;
+    margin-bottom:100px;
+    letter-spacing:3px;
+}
+
+.leader-container{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:70px;
+}
+
+.leader-content{
+    width:55%;
+}
+
+.leader-content h3{
+    font-size:30px;
+    margin-bottom:25px;
+    color:#d4af37;
+}
+
+.leader-content p{
+    font-size:19px;
+    line-height:1.9;
+    color:#f2f2f2;
+}
+
+.leader-image{
+    width:45%;
+}
+
+.leader-image img{
+    width:100%;
+    border-radius:30px;
+    box-shadow:0 30px 60px rgba(0,0,0,0.4);
+}
+
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:900px){
+
+    .teachers-container,
+    .leader-container{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .teacher-image,
+    .teacher-content,
+    .leader-content,
+    .leader-image{
+        width:100%;
+    }
+
+    .teacher-content h2{
+        font-size:40px;
+    }
+
+    .leader-title{
+        font-size:48px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- ================= OUR TEACHERS ================= -->
+
+<section class="teachers-section">
+
+    <div class="teachers-container">
+
+        <div class="teacher-image">
+            <img src="https://images.unsplash.com/photo-1577896851231-70ef18881754" alt="Teacher">
+        </div>
+
+        <div class="teacher-content">
+            <h2>Our Teachers</h2>
+            <p>
+                At Loyola High School, our teachers are the foundation of academic excellence and character formation.
+                With dedication, expertise, and passion for education, they guide students beyond textbooks
+                and inspire them to think critically, act responsibly, and dream boldly.
+                Through innovative teaching methodologies, personalized attention, and value-based instruction,
+                our educators create a nurturing environment where every student is encouraged to achieve their highest potential.
+                Their commitment to continuous improvement and holistic development ensures that students
+                grow not only academically but also morally, socially, and emotionally.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= MEET OUR LEADER ================= -->
+
+<section class="leader-section">
+
+    <h2 class="leader-title">Meet Our Leader</h2>
+
+    <div class="leader-container">
+
+        <div class="leader-content">
+            <h3>Principal – Loyola High School</h3>
+            <p>
+                Our respected Principal is a visionary leader committed to excellence,
+                discipline, and the holistic growth of every student.
+                With a strong belief in integrity, innovation, and inclusive education,
+                the leadership continuously strives to provide a safe,
+                progressive, and inspiring learning environment.
+                Under dynamic guidance, Loyola High School continues to flourish
+                as a center of academic distinction, nurturing confident,
+                responsible, and future-ready individuals.
+            </p>
+        </div>
+
+        <div class="leader-image">
+            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a" alt="Principal">
+        </div>
+
+    </div>
+
+</section>
+
+</body>
+</html>

@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Loyola High School | Academics</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#ffffff;
+    overflow-x:hidden;
+}
+
+/* SECTION STYLE */
+
+.section{
+    position:relative;
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:100px 10%;
+}
+
+.section-content{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:60px;
+    width:100%;
+    max-width:1300px;
+    opacity:0;
+    transform:translateY(60px);
+    transition:1s ease;
+}
+
+.section-content.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+.text{
+    flex:1;
+}
+
+.text h1{
+    font-size:60px;
+    font-weight:900;
+    color:#0b1f3a;
+    margin-bottom:20px;
+}
+
+.text p{
+    font-size:20px;
+    line-height:1.8;
+    color:#555;
+}
+
+.highlight{
+    color:#d4af37;
+    font-weight:700;
+}
+
+/* IMAGE */
+
+.image{
+    flex:1;
+}
+
+.image img{
+    width:100%;
+    border-radius:20px;
+    box-shadow:0 20px 50px rgba(0,0,0,0.15);
+}
+
+/* Alternating Layout */
+
+.reverse{
+    flex-direction:row-reverse;
+}
+
+/* Decorative Gold Line */
+
+.gold-line{
+    width:120px;
+    height:5px;
+    background:#d4af37;
+    margin-bottom:25px;
+}
+
+/* Responsive */
+
+@media(max-width:900px){
+    .section-content{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .reverse{
+        flex-direction:column;
+    }
+
+    .text h1{
+        font-size:40px;
+    }
+}
+</style>
+</head>
+<body>
+
+<!-- ================= PRE-PRIMARY ================= -->
+
+<section class="section">
+    <div class="section-content">
+        <div class="text">
+            <div class="gold-line"></div>
+            <h1>Pre-Primary Education</h1>
+            <p>
+                Our <span class="highlight">Pre-Primary Program</span> lays the foundation 
+                for joyful learning through play-based activities, creativity, 
+                and early skill development. We nurture curiosity, confidence, 
+                and communication skills in a safe and caring environment.
+            </p>
+        </div>
+        <div class="image">
+            <img src="https://images.unsplash.com/photo-1588072432836-e10032774350" alt="Pre Primary">
+        </div>
+    </div>
+</section>
+
+<!-- ================= PRIMARY ================= -->
+
+<section class="section">
+    <div class="section-content reverse">
+        <div class="text">
+            <div class="gold-line"></div>
+            <h1>Primary School</h1>
+            <p>
+                Our <span class="highlight">Primary Section</span> focuses on 
+                academic excellence, discipline, and character building. 
+                Students develop strong foundations in language, mathematics, 
+                science, and social studies with modern teaching methodologies.
+            </p>
+        </div>
+        <div class="image">
+            <img src="https://images.unsplash.com/photo-1577896851231-70ef18881754" alt="Primary School">
+        </div>
+    </div>
+</section>
+
+<!-- ================= HIGH SCHOOL ================= -->
+
+<section class="section">
+    <div class="section-content">
+        <div class="text">
+            <div class="gold-line"></div>
+            <h1>High School</h1>
+            <p>
+                Our <span class="highlight">High School Program</span> prepares students 
+                for board examinations and future careers through advanced academic 
+                training, leadership opportunities, life skills development, 
+                and career guidance in a disciplined environment.
+            </p>
+        </div>
+        <div class="image">
+            <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1" alt="High School">
+        </div>
+    </div>
+</section>
+
+<script>
+/* Scroll Animation */
+const sections = document.querySelectorAll('.section-content');
+
+window.addEventListener('scroll', () => {
+    sections.forEach(section => {
+        const sectionTop = section.getBoundingClientRect().top;
+        const triggerPoint = window.innerHeight - 100;
+
+        if(sectionTop < triggerPoint){
+            section.classList.add('show');
+        }
+    });
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Loyola High School - Rules & Regulations</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+    font-family:'Poppins', sans-serif;
+    margin:0;
+    background:#f4f6f5;
+}
+.container{
+    max-width:950px;
+    margin:50px 50px;
+    padding:0 20px;
+}
+.accordion{
+    background:linear-gradient(90deg,rgb(3, 127, 11));
+    color:white;
+    cursor:pointer;
+    padding:18px 25px;
+    width:100%;
+    border:none;
+    text-align:left;
+    font-size:17px;
+    font-weight:600;
+    border-radius:8px;
+    margin-bottom:12px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    transition:0.4s;
+    box-shadow:0 4px 12px rgba(0,0,0,0.08);
+}
+
+.accordion:hover{
+    box-shadow:0 6px 18px rgba(11,125,40,0.25);
+}
+
+/* ACTIVE ORANGE */
+.accordion.active{
+    background:#ff8800;
+    box-shadow:0 6px 20px rgba(255, 136, 0, 0.932);
+}
+
+.icon{
+    font-size:20px;
+}
+
+.panel{
+    background:white;
+    max-height:0;
+    overflow:hidden;
+    transition:max-height 0.5s ease;
+    border-radius:0 0 8px 8px;
+    margin-top:-8px;
+    margin-bottom:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.06);
+    padding:0 25px;
+}
+
+
+#panel1{
+	background:white;
+    max-height:fit-content;
+    overflow:visible;
+    transition:max-height 0.5s ease;
+    border-radius:0 0 8px 8px;
+    margin-top:-8px;
+    margin-bottom:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.06);
+    padding:0 25px;
+}
+
+#accordion1{
+	background:linear-gradient(90deg,  #ff8800, ORANGE );
+}
+
+.panel-content{
+    padding:20px 0;
+}
+
+.panel ul{
+    padding-left:18px;
+}
+
+.panel ul li{
+    margin-bottom:10px;
+    line-height:1.7;
+    font-size:14.5px;
+    color:#333;
+}
+
+
+
+
+   header{position:fixed;top:0;width:100%;background:#eff1f2;display:flex;justify-content:space-between;align-items:center;padding:0;box-shadow:0 4px 20px rgba(0,0,0,0.08);z-index:1000;transition:0.3s;}
+    header.scrolled{padding:10px 60px;}
+
+    .logo{font-size:26px;font-weight:800;color:#0a2a66;}
+
+nav {
+  display: flex;
+  gap: 25px;
+  align-items: center;
+  margin-right: 5%;
+}
+
+.dropdown {
+  position: relative;
+}
+
+.dropbtn {
+  text-decoration: none;
+  color: #333;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.dropdown-content {
+  position: absolute;
+  top: 40px;
+  left: 0;
+  background: #0a2a66;
+  min-width: 240px;
+  border-radius: 10px;
+  padding: 10px 0;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  z-index: 999;
+
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition: all 0.3s ease;
+}
+
+/* 🔥 SHOW DROPDOWN ON HOVER */
+.dropdown:hover .dropdown-content {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+/* Rotate arrow on hover */
+.dropdown:hover .arrow {
+  transform: rotate(180deg);
+}
+
+
+
+.dropdown-content li {
+  list-style: none;
+}
+
+.dropdown-content li a {
+  display: block;
+  padding: 12px 20px;
+  color: white;
+  text-decoration: none;
+}
+
+.dropdown-content li a:hover {
+  background: rgba(255,255,255,0.2);
+}
+
+.arrow {
+  font-size: x-small;
+  margin-left: 5px;
+  transition: 0.3s;
+}
+
+.rotate {
+  transform: rotate(180deg);
+}
+
+
+</style>
+</head>
+<body>
+   
+<header>
+  <img src="logo.png" width="60px">
+  <div class="logo">Loyola High School</div>
+
+  <nav>
+
+    <div class="dropdown">
+      <a href="" class="dropbtn">Home</a>
+    </div>
+
+    <div class="dropdown">
+      <a href="#" class="dropbtn">
+        About <span class="arrow">▼</span>
+      </a>
+      <ul class="dropdown-content">
+        <li><a href="#">About LHS</a></li>
+        <li><a href="aboutschool.html">About School</a></li>
+        <li><a href="vii-miis.html">Vision & Mission</a></li>
+    
+      </ul>
+    </div>
+
+    <div class="dropdown">
+      <a href="#" class="dropbtn">
+        School <span class="arrow">▼</span>
+      </a>
+      <ul class="dropdown-content">
+        <li><a href="rules.html">School Rules</a></li>
+        <li><a href="anthem.html">School Anthem</a></li>
+        <li><a href="events.html">Celebration & Events</a></li>
+        <li><a href="extraact.html">Extra Curricular Activities</a></li>
+        <li><a href="safety.html">Safety with us</a></li>
+      </ul>
+    </div>
+
+    <div class="dropdown">
+      <a href="#" class="dropbtn">
+        Academics <span class="arrow">▼</span>
+      </a>
+      <ul class="dropdown-content">
+        <li><a href="teachers.html">Our Teachers</a></li>
+        <li><a href="abcd.html"> Curriculum</a></li>
+      </ul>
+    </div>
+
+    <div class="dropdown">
+      <a href="#" class="dropbtn">
+        Admission <span class="arrow">▼</span>
+      </a>
+      <ul class="dropdown-content">
+        <li><a href="process.html">Process</a></li>
+        <li><a href="fees.html">Fees</a></li>
+      </ul>
+    </div>
+    </div>
+
+    <div class="dropdown">
+      <a href="#" class="dropbtn">
+        Contact <span class="arrow"></span>
+      </a>
+    </div>
+  </nav>
+</header>
+
+<img src="rulesimg.png" alt="" width="100%">
+<div class="container">
+
+<!-- DISCIPLINARY ACTION -->
+<button class="accordion" id="accordion1">DISCIPLINARY ACTION <span class="icon">+</span></button>
+<div class="panel" id="panel1">
+<div class="panel-content">
+<ul>
+<li>Bullying, ragging, violence or abusive language is strictly prohibited.</li>
+<li>Damage to school property will result in fine and suspension.</li>
+<li>Disrespect towards teachers or staff will not be tolerated.</li>
+<li>Serious misconduct may lead to dismissal from school.</li>
+<li>Absence without information for more than 7 days may cancel admission.</li>
+<li>Non-payment of fees within due date may lead to removal from rolls.</li>
+</ul>
+</div>
+</div>
+
+<!-- ENGLISH SPEAKING RULE -->
+<button class="accordion">ENGLISH SPEAKING RULE <span class="icon">+</span></button>
+<div class="panel">
+<div class="panel-content">
+<ul>
+<li>Students must speak in English inside the school campus.</li>
+<li>English communication is compulsory in classrooms and corridors.</li>
+<li>Use of other languages during school hours is discouraged.</li>
+<li>A fine of ₹10 will be imposed for speaking in other languages.</li>
+<li>Repeated violation may lead to disciplinary warning.</li>
+</ul>
+</div>
+</div>
+<!-- HEALTH & CAMPUS MAINTENANCE RULES -->
+<button class="accordion">HEALTH & CAMPUS MAINTENANCE RULES <span class="icon">+</span></button>
+<div class="panel">
+<div class="panel-content">
+<ul>
+<li>Junk food, soft drinks, and outside food are strictly not allowed inside the campus.</li>
+<li>Chewing gum inside the school campus is strictly prohibited. A fine of ₹100 will be imposed on students found chewing gum.</li>
+<li>Students must keep classrooms, corridors, and playground clean at all times.</li>
+<li>Littering inside the campus is strictly prohibited and may result in fine.</li>
+<li>Students must use dustbins provided in school premises.</li>
+<li>Spitting or damaging walls, desks, or washrooms is strictly prohibited.</li>
+<li>Personal hygiene must be maintained by all students.</li>
+<li>Water and electricity should not be wasted.</li>
+</ul>
+</div>
+</div>
+
+<!-- CODE OF CONDUCT - STUDENTS -->
+<button class="accordion">CODE OF CONDUCT - STUDENTS <span class="icon">+</span></button>
+<div class="panel">
+<div class="panel-content">
+<ul>
+<li>Maintain discipline inside and outside the campus.</li>
+<li>Wear proper uniform daily.</li>
+<li>Keep classrooms and campus clean.</li>
+<li>Mobile phones and electronic gadgets are strictly prohibited.</li>
+<li>Respect school property and fellow students.</li>
+<li>Participate actively in academic and co-curricular activities.</li>
+</ul>
+</div>
+</div>
+
+<!-- ATTENDANCE -->
+<button class="accordion">ATTENDANCE RULES <span class="icon">+</span></button>
+<div class="panel">
+<div class="panel-content">
+<ul>
+<li>Minimum 75% attendance is compulsory for promotion.</li>
+<li>Leave must be applied in writing by parents.</li>
+<li>Medical leave requires valid certificate.</li>
+<li>Late arrival more than three times will invite warning.</li>
+</ul>
+</div>
+</div>
+
+<!-- SCHOOL TRANSPORT -->
+<button class="accordion">SCHOOL TRANSPORT RULES <span class="icon">+</span></button>
+<div class="panel">
+<div class="panel-content">
+<ul>
+<li>Students must reach bus stop 5 minutes before time.</li>
+<li>No shouting or misbehavior in school bus.</li>
+<li>Carry bus ID card daily.</li>
+<li>Damage to bus property will be fined.</li>
+<li>Transport facility may be cancelled for serious misconduct.</li>
+</ul>
+</div>
+</div>
+<!-- EXAMINATION RULES -->
+<button class="accordion">EXAMINATION RULES <span class="icon">+</span></button>
+<div class="panel">
+<div class="panel-content">
+<ul>
+<li>Students must reach examination hall 15 minutes before time.</li>
+<li>Carry admit card and required stationery.</li>
+<li>Any form of cheating or malpractice will lead to strict action.</li>
+<li>Exchange of papers or talking during exam is prohibited.</li>
+<li>Students must follow invigilator instructions strictly.</li>
+</ul>
+</div>
+</div>
+
+<!-- LIBRARY RULES -->
+<button class="accordion">LIBRARY RULES <span class="icon">+</span></button>
+<div class="panel">
+<div class="panel-content">
+<ul>
+<li>Maintain silence inside the library.</li>
+<li>Library books must be returned on or before due date.</li>
+<li>Damage or loss of books must be compensated.</li>
+<li>Borrowing card is compulsory for issuing books.</li>
+<li>No eating or drinking allowed inside library.</li>
+</ul>
+</div>
+</div>
+
+<!-- COMPUTER LAB RULES -->
+<button class="accordion">COMPUTER LAB RULES <span class="icon">+</span></button>
+<div class="panel">
+<div class="panel-content">
+<ul>
+<li>Students must follow lab instructor instructions.</li>
+<li>Unauthorized software installation is prohibited.</li>
+<li>Do not damage or mis-handle computer equipment.</li>
+<li>Internet usage only for academic purposes.</li>
+<li>Report any technical issue immediately to lab in-charge.</li>
+</ul>
+</div>
+</div>
+
+<!-- SAFETY & SECURITY RULES -->
+<button class="accordion">SAFETY & SECURITY RULES <span class="icon">+</span></button>
+<div class="panel">
+<div class="panel-content">
+<ul>
+<li>Students must carry school ID card daily.</li>
+<li>Entry without uniform and ID card is not allowed.</li>
+<li>Visitors must obtain permission from office.</li>
+<li>No dangerous objects allowed inside campus.</li>
+<li>Follow safety instructions during fire drills.</li>
+</ul>
+</div>
+</div>
+
+<!-- GENERAL DISCIPLINE RULES -->
+<button class="accordion">GENERAL DISCIPLINE RULES <span class="icon">+</span></button>
+<div class="panel">
+<div class="panel-content">
+<ul>
+<li>Students must stand in proper queue during assembly.</li>
+<li>No running or shouting in corridors.</li>
+<li>Respect national anthem and school prayer.</li>
+<li>Maintain personal hygiene and neat appearance.</li>
+<li>Students must follow all instructions given by school authorities.</li>
+</ul>
+</div>
+</div>
+
+</div>
+
+
+
+
+<script>
+
+var acc = document.querySelectorAll(".accordion");
+
+acc.forEach(button => {
+    button.addEventListener("click", function(){
+
+        acc.forEach(item => {
+            if(item !== this){
+                item.classList.remove("active");
+                item.nextElementSibling.style.maxHeight = null;
+                item.querySelector(".icon").innerHTML = "+";
+            }
+        });
+
+        this.classList.toggle("active");
+        let panel = this.nextElementSibling;
+        let icon = this.querySelector(".icon");
+
+        if(panel.style.maxHeight){
+            panel.style.maxHeight = null;
+            icon.innerHTML = "+";
+        } else {
+            panel.style.maxHeight = panel.scrollHeight + "px";
+            icon.innerHTML = "-";
+        }
+    });
+});
+
+</script>
+
+</body>
+</html>

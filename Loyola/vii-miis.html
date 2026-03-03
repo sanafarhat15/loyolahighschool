@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Loyola High School - Values & Vision</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f6f4ef;
+    color:#222;
+}
+
+/* ====== SECTION COMMON ====== */
+
+.section{
+    padding:90px 10%;
+}
+
+.container{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:60px;
+}
+
+.container.reverse{
+    flex-direction:row-reverse;
+}
+
+.text{
+    flex:1;
+}
+
+.image{
+    flex:1;
+}
+
+.image img{
+    width:100%;
+    border-radius:10px;
+}
+
+/* ====== HEADINGS ====== */
+
+h2{
+    font-size:40px;
+    margin-bottom:25px;
+    color:#0b1f3a;
+}
+
+.highlight{
+    color:#caa23c;
+}
+
+p{
+    font-size:17px;
+    line-height:1.8;
+    margin-bottom:20px;
+}
+
+/* Bullet Style */
+
+.bullet{
+    display:flex;
+    align-items:flex-start;
+    margin-bottom:18px;
+}
+
+.dot{
+    width:10px;
+    height:10px;
+    background:#caa23c;
+    border-radius:50%;
+    margin-right:12px;
+    margin-top:8px;
+}
+
+/* ====== GREEN SECTION (LOYOLA NAVY BACKGROUND) ====== */
+
+.partnership{
+    background:#0b1f3a;
+    color:#fff;
+}
+
+.partnership h2{
+    color:#fff;
+}
+
+.partnership .highlight{
+    color:#caa23c;
+}
+
+.partnership-container{
+    display:flex;
+    justify-content:space-between;
+    gap:60px;
+}
+
+.partnership-left{
+    flex:1;
+}
+
+.partnership-right{
+    flex:1;
+}
+
+/* Accordion */
+
+.accordion{
+    background:#ffffff;
+    color:#222;
+    border-radius:10px;
+    overflow:hidden;
+}
+
+.accordion-item{
+    border-bottom:1px solid #eee;
+}
+
+.accordion-header{
+    padding:18px 20px;
+    cursor:pointer;
+    font-weight:600;
+    background:#caa23c;
+    color:#fff;
+}
+
+.accordion-content{
+    padding:20px;
+    display:none;
+    background:#fff;
+}
+
+.accordion-item.active .accordion-content{
+    display:block;
+}
+
+@media(max-width:900px){
+
+    .container,
+    .partnership-container{
+        flex-direction:column;
+    }
+
+}
+</style>
+</head>
+<body>
+
+<!-- ===== VALUES SECTION ===== -->
+
+<section class="section">
+    <div class="container">
+        <div class="text">
+            <h2>Our Values at <span class="highlight">Loyola High School</span></h2>
+
+            <p>Our school encourages students to appreciate the wonders of the world, the strengths of others, and the contribution of all those who have gone before. It fosters individual growth and encourages generosity of spirit.</p>
+
+            <div class="bullet">
+                <div class="dot"></div>
+                <p>Positive learning environment built on love, respect, discipline and responsibility embedded in our curriculum.</p>
+            </div>
+
+            <div class="bullet">
+                <div class="dot"></div>
+                <p>Encouraging students to choose what is right through moral values rather than fear of punishment.</p>
+            </div>
+
+            <div class="bullet">
+                <div class="dot"></div>
+                <p>True education that develops knowledge, skills, character and leadership for lifelong success.</p>
+            </div>
+        </div>
+
+        <div class="image">
+            <img src="https://images.pexels.com/photos/5212345/pexels-photo-5212345.jpeg" alt="">
+        </div>
+    </div>
+</section>
+
+
+<!-- ===== VISION SECTION ===== -->
+
+<section class="section" style="background:#ffffff;">
+    <div class="container reverse">
+        <div class="text">
+            <h2>Our <span class="highlight">Vision</span></h2>
+
+            <div class="bullet">
+                <div class="dot"></div>
+                <p>A strong foundation of academic excellence and practical skills.</p>
+            </div>
+
+            <div class="bullet">
+                <div class="dot"></div>
+                <p>Spiritual and moral integrity rooted in honesty and discipline.</p>
+            </div>
+
+            <div class="bullet">
+                <div class="dot"></div>
+                <p>Curiosity, confidence and a desire for lifelong learning.</p>
+            </div>
+
+            <div class="bullet">
+                <div class="dot"></div>
+                <p>Strong self-esteem and leadership qualities.</p>
+            </div>
+        </div>
+
+        <div class="image">
+            <img src="https://images.pexels.com/photos/8613089/pexels-photo-8613089.jpeg" alt="">
+        </div>
+    </div>
+</section>
+
+
+<!-- ===== PARTNERSHIP SECTION ===== -->
+
+<section class="section partnership">
+    <div class="partnership-container">
+
+        <div class="partnership-left">
+            <h2>Our Partnership with <span class="highlight">Parents</span></h2>
+
+            <p>At Loyola High School, we believe that parents play a vital role in their child’s educational journey. Together, we create a nurturing environment that promotes respect, resilience, and responsibility.</p>
+        </div>
+
+        <div class="partnership-right">
+            <div class="accordion">
+
+                <div class="accordion-item active">
+                    <div class="accordion-header">Active Engagement</div>
+                    <div class="accordion-content">
+                        Attend meetings, school events and stay involved in your child’s progress and school activities.
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <div class="accordion-header">Effective Communication</div>
+                    <div class="accordion-content">
+                        Maintain open communication with teachers and school management.
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <div class="accordion-header">Adherence to Policies</div>
+                    <div class="accordion-content">
+                        Follow school rules and encourage discipline at home.
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <div class="accordion-header">Safety & Well-being</div>
+                    <div class="accordion-content">
+                        Support initiatives that ensure a safe and secure environment for all students.
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<script>
+const headers = document.querySelectorAll(".accordion-header");
+
+headers.forEach(header => {
+    header.addEventListener("click", () => {
+        const item = header.parentElement;
+        item.classList.toggle("active");
+    });
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>SSC Admission - Loyola High School</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+body{
+    margin:0;
+    padding:0;
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(to bottom,#f4f9f6,#ffffff);
+    color:#222;
+}
+
+.container{
+    max-width:1200px;
+    margin:80px auto;
+    padding:0 20px;
+}
+
+/* Header */
+.header{
+    text-align:center;
+    max-width:900px;
+    margin:0 auto 70px;
+}
+
+.header h2{
+    font-size:38px;
+    color:#0b5e2e;
+    margin-bottom:15px;
+}
+
+.header p{
+    font-size:17px;
+    line-height:1.8;
+    color:#444;
+}
+
+/* Grid */
+.grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+}
+
+/* Cards */
+.card{
+    background:#ffffff;
+    border-radius:25px;
+    padding:40px;
+    box-shadow:0 20px 40px rgba(0,0,0,0.08);
+    transition:0.4s ease;
+}
+
+.card:hover{
+    transform:translateY(-6px);
+}
+
+.card h3{
+    text-align:center;
+    font-size:26px;
+    color:#0b5e2e;
+    margin-bottom:30px;
+    position:relative;
+}
+
+.card h3::after{
+    content:"";
+    width:60px;
+    height:4px;
+    background:#d4af37;
+    display:block;
+    margin:10px auto 0;
+    border-radius:5px;
+}
+
+/* Table */
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th{
+    text-align:left;
+    padding:15px;
+    background:#eaf4ee;
+    color:#0b5e2e;
+    font-weight:600;
+}
+
+td{
+    padding:15px;
+    border-bottom:1px solid #eee;
+}
+
+td:last-child{
+    text-align:right;
+    font-weight:600;
+}
+
+/* Note */
+.note{
+    margin-top:25px;
+    padding:15px;
+    background:#fff8e6;
+    border-left:5px solid #d4af37;
+    font-size:14px;
+    color:#555;
+}
+
+/* List */
+ul{
+    list-style:none;
+    padding:0;
+}
+
+ul li{
+    margin-bottom:15px;
+    font-size:16px;
+    display:flex;
+    align-items:flex-start;
+    gap:10px;
+}
+
+.check{
+    min-width:22px;
+    height:22px;
+    border-radius:50%;
+    background:#0b5e2e;
+    color:#fff;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:13px;
+}
+
+/* Responsive */
+@media(max-width:900px){
+    .grid{
+        grid-template-columns:1fr;
+    }
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<div class="header">
+    <h2>SSC Admission – Loyola High School</h2>
+    <p>
+        Admissions are limited and processed on a first-come, first-served basis.
+        Kindly complete the admission procedure and submit all required documents
+        to secure your child’s seat.
+    </p>
+</div>
+
+<div class="grid">
+
+<!-- Fee Structure -->
+<div class="card">
+    <h3>SSC Fee Structure</h3>
+
+    <table>
+        <tr>
+            <th>Classes</th>
+            <th>Annual Fees (Approx.)</th>
+        </tr>
+        <tr>
+            <td>LKG & UKG</td>
+            <td>₹12,000 – ₹14,000</td>
+        </tr>
+        <tr>
+            <td>Class I – V</td>
+            <td>₹16,000 – ₹21,000</td>
+        </tr>
+        <tr>
+            <td>Class VI – VIII</td>
+            <td>₹22,000 – ₹30,000</td>
+        </tr>
+        <tr>
+            <td>Class IX – X</td>
+            <td>₹32,000 – ₹48,000</td>
+        </tr>
+    </table>
+
+    <div class="note">
+        <strong>Note:</strong> The above fee structure is approximate and subject to revision.
+        Parents are kindly requested to contact the school office for detailed and updated fee information before payment.
+    </div>
+</div>
+
+<!-- Documents Required -->
+<div class="card">
+    <h3>Documents Required</h3>
+
+    <ul>
+        <li><span class="check">✓</span> 2–4 passport size photographs (Student)</li>
+        <li><span class="check">✓</span> Birth Certificate (Original & Copy)</li>
+        <li><span class="check">✓</span> Aadhaar Card Copy</li>
+        <li><span class="check">✓</span> Previous Year Marks Statement</li>
+        <li><span class="check">✓</span> Original Transfer Certificate (if applicable)</li>
+        <li><span class="check">✓</span> Declaration Form (Signed by Parents)</li>
+        <li><span class="check">✓</span> Transport Requisition Form (if required)</li>
+        <li><span class="check">✓</span> Caste Certificate (if applicable)</li>
+    </ul>
+
+    <div class="note">
+        Please ensure all documents are submitted at the time of admission verification.
+        Incomplete applications may not be processed.
+    </div>
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
